@@ -1,4 +1,4 @@
-def average(numbers):
+def average(number):
     return sum(numbers) / len(numbers) if numbers else 0
 
 if __name__ == "__main__":
